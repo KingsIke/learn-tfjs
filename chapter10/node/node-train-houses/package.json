@@ -4,9 +4,9 @@
   "description": "Showing npm non-browser example with Node.js",
   "main": "lib/index.js",
   "scripts": {
-    "start": "npm run build:live",
-    "build": "tsc -p .",
-    "build:live": "nodemon --watch 'src/**/*.js' --exec \"ts-node\" src/index.js"
+    "start": "node init && npm run build:live",
+    "build": "node init && tsc -p .",
+    "build:live": "node init && nodemon --watch 'src/**/*.js' --exec \"ts-node\" src/index.js"
   },
   "repository": {
     "type": "git",

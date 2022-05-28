@@ -4,10 +4,10 @@
   "description": "Showing npm non-browser example with Node.js",
   "main": "lib/index.js",
   "scripts": {
-    "start": "npm run large",
-    "build": "tsc -p .",
+    "start": "node init && npm run large",
+    "build": "node init && tsc -p .",
     "large": "node --max-old-space-size=5096 -- node_modules/.bin/ts-node -P tsconfig.json src/index.js",
-    "build:live": "nodemon --watch 'src/**/*.js' --exec \"ts-node\" src/index.js"
+    "build:live": "node init && nodemon --watch 'src/**/*.js' --exec \"ts-node\" src/index.js"
   },
   "repository": {
     "type": "git",
